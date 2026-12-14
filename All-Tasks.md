@@ -47,7 +47,7 @@
 
 ### Exercise 1: Testing Transactions in PostgreSQL
 
-- **Task 1:** Create a table Customers with column customer_id, full_name, and email. The column types should be VARCHAR. Set primary the key.
+- **Task 1:** Create a table Customers with column customer_id, full_name, and email. The column types should be VARCHAR. Set the primary key, make full_name and email NOT NULL, and make email UNIQUE.
 - **Task 2:** Try to insert Charlie Brown into the table, with customer_id 3. Use the format Values(customer_id, full_name) for the actual record.
 - **Task 3:** Try to insert Eve Davis into the table, with customer_id 4, and email alice@example.com. Use the format Values(customer_id, full_name, email) for the actual record.
 - **Task 4:** Try to set the balance of customer with account_id 101 to -50. Complete the query below.
